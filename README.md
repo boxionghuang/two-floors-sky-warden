@@ -1,6 +1,8 @@
 # Two Floors: Sky Warden
 
-CDT501 individual extension v1.0, based on the Solis (Group 6) prototype.
+**HUANG Boxiong (3231258)** · CDT501, Section 3
+
+Individual extension v1.0, based on the Solis (Group 6) prototype.
 
 ## Play
 
