@@ -2,7 +2,7 @@
 
 **HUANG Boxiong (3231258)** · CDT501, Section 3
 
-Individual extension v1.0, based on the Solis (Group 6) prototype.
+Individual extension v1.0, based on the Solis (Group 9) prototype.
 
 ## Play
 
